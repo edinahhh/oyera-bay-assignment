@@ -4,104 +4,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OYERA BAY DASHBOARD</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
+    <title>Document</title>
 </head>
 
 <body>
+    <!DOCTYPE html>
+    <html lang="en">
 
-    <div class="header">
-        <h1>Dashboard</h1>
-        <p>Welcome to Oyera auto bay </p>
-    </div>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>OYERA AUTO BAY Dashboard</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    <div class="menu">
-        <a href="customer_registration.html" >customer infomation</a>
-        <a href="technician_registration.html">technician information</a>
-        <a href="contact.html">contact information</a>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-  <style>
-    .row.content {height: 550px}
+    </head>
+
+    <body>
     
-    .sidenav {
-      background-color: #f1f1f1;
-      height: 100%;
-    }
-        
-    @media screen and (max-width: 767px) {
-      .row.content {height: auto;} 
-    }
-  </style>
-</head>
-<body>
+        <div class="dashboard">
+            <aside class="sidebar">
+                <h2>OYERA AUTO BAY</h2>
+                <ul>
+                    <li>Dashboard</li>
+                    <li>Services</li>
+                    <li>Bookings</li>
+                    <li>Customers</li>
+                    <li>Reports</li>
+                    <li>Settings</li>
+                </ul>
+            </aside>
 
-<nav class="navbar navbar-inverse visible-xs">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>                        
-      </button>
-      <a class="navbar-brand" href="#">Logo</a>
-    </div>
-    <div class="collapse navbar-collapse" id="myNavbar">
-      <ul class="nav navbar-nav">
-        
-  </div>
-</nav>
+            <main class="main-content">
+                <header>
+                    <h1>DASHBOARD</h1>
+                </header>
 
-    <div class="container">
+                <section class="cards">
+                    <div class="card">
+                        <h3>SERVICES</h3>
+                        <p>120</p>
+                    </div>
+                    <div class="card">
+                        <h3>BOOKINGS</h3>
+                        <p></p>
+                    </div>
+                    <div class="card">
+                        <h3>Customers</h3>
+                        <p>1000+</p>
+                    </div>
+                </section>
 
-        <div class="card">
-            <h2>38</h2>
-            <p>technicians available</p>
+                <section class="table-section">
+                    <h2>Recent Bookings</h2>
+                    <table>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                        <tr>
+                            <td>Kirabo Whitney</td>
+                            <td>Car polishing</td>
+                            <td>10 June</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Bainomugisha T</td>
+                            <td>Wheel alignment</td>
+                            <td>unknown</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Kabuga Alfa</td>
+                            <td>Car cleaning</td>
+                            <td>4 july</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Kisakye Martha</td>
+                            <td>Not specified</td>
+                            <td>today</td>
+                            <td>Pending</td>
+                        </tr>
+                    </table>
+                </section>
+            </main>
         </div>
+    </body>
 
-        <div class="card">
-            <h2>13</h2>
-            <p>vehicles available</p>
-        </div>
-
-        <div class="card">
-            <h2>Fully Booked days</h2>
-            <p> MON and TUE</p>
-        </div>
-
-        <table>
-            <tr>
-                <th>customer</th>
-                <th>service type</th>
-                <th>status</th>
-                <th>car_plate</th>
-            </tr>
-
-            <tr>
-                <td>Whitney Kirabo</td>
-                <td>oil change</td>
-                <td>completed</td>
-                <td>UA 879Y</td>
-            </tr>
-
-            <tr>
-                <td>Kisakye Martha</td>
-                <td>wheel alignmet</td>
-                <td>In progress</td>
-                <td>UBB 234R</td>
-            </tr>
-
-            <tr>
-                <td>Biyinzika Jonathan</td>
-                <td>car polishing</td>
-                <td>Pending</td>
-                <td>UG 2637737</td>
-            </tr>
-
-        </table>
-
+    </html>
 </body>
 
 </html>
