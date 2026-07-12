@@ -2,40 +2,161 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <img scr="truck.jpg" >
+  <title>Customer Registration</title>
 
 <body>
-    <p>My customer register</p>
-    <a href="index.html">Home page</a>
-    <a href="technician_registration.html">Technician Registration</a>
-    <link rel="stylesheet" href="style.css">
+  <div class="container">
+    <div class="sidebar">
+    <h2 REGISTRATION></h2>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="customer_display.html">View Customers</a>
+    <a href="contact.html">Contact</a>
+    
 
-    <form>
+    <div class="content">
+  </div>
+  <style>
 
-        <div class="mb-3">
-            <label for="exampleInputEmail1" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-        </div>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+ 
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;
+    padding: 20px;
+  }
+ 
+  .form-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+ 
+  .form-container h2 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+  }
+ 
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+ 
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444444;
+  }
+ 
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+ 
+  input:focus {
+    outline: none;
+    border-color: #4a90e2;
+  }
+ 
+  
+  .btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+ 
+  .btn-submit:hover {
+    background-color: #357abd;
+  }
+ 
+  
+  .login-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+ 
+  .login-link a {
+    color: #4a90e2;
+    text-decoration: none;
+  }
+ 
+  .login-link a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+ 
+<body>
+ 
+  <div class="form-container">
+    <h2>Customer Registration</h2>
 
-        <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="exampleInputPassword1">
-        </div>
-
-        <div class="mb-3 form-check">
-            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-            <label class="form-check-label" for="exampleCheck1">Check me out</label>
-        </div>
-        
-        <button type="submit" class="btn btn-primary">Submit</button>
+ 
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+      </div>
+ 
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+ 
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+      </div>
+ 
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Create a password" required>
+      </div>
+ 
+      <div class="form-group">
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
+      </div>
+ 
+      <button type="submit" class="btn-submit">Register</button>
+ 
     </form>
+ 
+    <div class="login-link">
+      Already have an account? <a href="#">Login here</a>
+    </div>
+ 
 
-
+ 
 </body>
+  </head>
 
-</html>
+    
