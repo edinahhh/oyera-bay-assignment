@@ -4,159 +4,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <img scr="truck.jpg" >
   <title>Customer Registration</title>
 
 <body>
-  <div class="container">
-    <div class="sidebar">
-    <h2 REGISTRATION></h2>
-    <a href="index.html">Home</a>
-    <a href="dashboard.html">Dashboard</a>
-    <a href="customer_display.html">View Customers</a>
-    <a href="contact.html">Contact</a>
-    
+      <style>
+        body {
+          font-family: Arial, sans-serif;
+          background-color: lightseagreen;
+        }
 
-    <div class="content">
-  </div>
-  <style>
+        h2 {
+          text-align: center;
+          color: navy;
+        }
 
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
- 
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f2f2f2; 
-    display: flex;
-    justify-content: center; 
-    align-items: center;    
-    min-height: 100vh;
-    padding: 20px;
-  }
- 
-  .form-container {
-    background-color: #ffffff;
-    width: 100%;
-    max-width: 420px;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-  }
- 
-  .form-container h2 {
-    text-align: center;
-    color: #333333;
-    margin-bottom: 20px;
-  }
- 
-  
-  .form-group {
-    margin-bottom: 15px;
-  }
- 
-  label {
-    display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
-    color: #444444;
-  }
- 
-  input[type="text"],
-  input[type="email"],
-  input[type="password"],
-  input[type="tel"] {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #cccccc;
-    border-radius: 5px;
-    font-size: 14px;
-  }
- 
-  input:focus {
-    outline: none;
-    border-color: #4a90e2;
-  }
- 
-  
-  .btn-submit {
-    width: 100%;
-    padding: 12px;
-    background-color: #4a90e2;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    cursor: pointer;
-    margin-top: 10px;
-  }
- 
-  .btn-submit:hover {
-    background-color: #357abd;
-  }
- 
-  
-  .login-link {
-    text-align: center;
-    margin-top: 15px;
-    font-size: 14px;
-  }
- 
-  .login-link a {
-    color: #4a90e2;
-    text-decoration: none;
-  }
- 
-  .login-link a:hover {
-    text-decoration: underline;
-  }
-</style>
-</head>
- 
-<body>
- 
-  <div class="form-container">
-    <h2>Customer Registration</h2>
+        table {
+          margin: auto;
+          background-color: white;
+          padding: 20px;
+          border-radius: 10px;
+          box-shadow: 0 0 10px gray;
+        }
 
- 
-      <div class="form-group">
-        <label for="fullname">Full Name</label>
-        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
-      </div>
- 
-      <div class="form-group">
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email" required>
-      </div>
- 
-      <div class="form-group">
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
-      </div>
- 
-      <div class="form-group">
-        <label for="password">Password</label>
-        <input type="password" id="password" name="password" placeholder="Create a password" required>
-      </div>
- 
-      <div class="form-group">
-        <label for="confirm-password">Confirm Password</label>
-        <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
-      </div>
- 
-      <button type="submit" class="btn-submit">Register</button>
- 
-    </form>
- 
-    <div class="login-link">
-      Already have an account? <a href="#">Login here</a>
-    </div>
- 
+        td {
+          padding: 10px;
+        }
 
- 
-</body>
-  </head>
+        input {
+          width: 250px;
+          padding: 8px;
+          border: 1px solid gray;
+          border-radius: 5px;
+        }
 
-    
+        input[type="submit"] {
+          background-color: royalblue;
+          color: white;
+          border: none;
+          cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+          background-color: darkblue;
+        }
+
+        .menu {
+          text-align: center;
+          margin-bottom: 20px;
+        }
+
+        .menu a {
+          text-decoration: none;
+          margin: 10px;
+          color: navy;
+          font-weight: bold;
+        }
+      </style>
+
+      </head>
+
+      <body>
+
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="customer_display.html">View Customers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <h2>Customer Registration</h2>
+
+        <form>
+
+          <table>
+
+            <tr>
+              <td>Full Name</td>
+              <td><input type="text" placeholder="Enter your full name">
+              </td>
+            </tr>
+
+            <tr>
+              <td>Email Address</td>
+              <td><input type="email" placeholder="Enter your email">
+              </td>
+            </tr>
+
+            <tr>
+              <td>Phone Number</td>
+              <td><input type="tel" placeholder="Enter your phone number">
+              </td>
+            </tr>
+
+            <tr>
+              <td>Password</td>
+              <td><input type="password" placeholder="Create password">
+              </td>
+            </tr>
+
+            <tr>
+              <td>Confirm Password</td>
+              <td><input type="password" placeholder="Confirm password">
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+              <td><input type="submit" value="Register">
+              </td>
+            </tr>
+
+          </table>
+
+        </form>
+
+      </body>
+
+</html>
